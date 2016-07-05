@@ -12,8 +12,7 @@ Poseidon is a service center management software. Designed as a solution for kee
 
 ## To contribute / try out in dev mode : set up the following apps in your dev environment
 
-* JDK 1.6 or higher(1.8 is preferred)
-* MySQL Community server (Database), MySql workbench latest versions
+* JDK 1.8
 * tomcat / JBoss
 * Java IDE (Preferred Intellij IDEA Community Edition)
 * Git (with out this also it will work fine, as Intellij & Eclipse support checkout from the IDE itself)
@@ -21,9 +20,8 @@ Poseidon is a service center management software. Designed as a solution for kee
 ## Steps for testing the Application
 * Install all the above
 * Download the war file from the dist directory
-* Create a user localuser in mysql (with password as localuser)
-* Restore the db file from the code ( a file named databaseScripts.sql is available at WebContent/WEB_INF/databaseDesign directory)
-* Assign desired permission to the localuser for the new schema
+* hsql db is inbuilt and can help work the app in demo mode, we can change the configurations when the product is ready to ship.
+* If an external db is used, restore the db file from the code ( a file named databaseScripts.sql is available at WEB_INF/databaseDesign directory)
 * Put the war file in the app server deployment directory ( jboss/server/default/deploy for jboss & webapps in tomcat)
 * Start the server
 * In http://localhost:8080/Poseidon/ our application will be up and running.
@@ -32,16 +30,15 @@ Poseidon is a service center management software. Designed as a solution for kee
 * try log in with admin/admin. Explore !!!
 
 ## Technologies used
-* spring multi action controller
+* spring mvc 4
 * jquery
 * jdbc to connect to the MySQL db
 * Twitter bootstrap 3
 * Jasper reports
 * juni4
-* ant
+* gradle
 
 ## The changes we plan
 * Hibernate
 * Internationalization of pages (web pages, its partially done now)
 * spring boot
-* gradle

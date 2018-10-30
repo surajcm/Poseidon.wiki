@@ -1,6 +1,6 @@
 # Poseidon
 
-Poseidon is a service center management software. Designed as a solution for keeping the inventory and billing for a laptop service centre.
+Poseidon is a service center management software. Designed as a solution for keeping the inventory and billing for a laptop service center.
 
 ![Poseidon](https://s12.postimg.org/8ai4xrrkd/screenshot-192.168.71.63_9090_2017-05-19_02-12-2.jpg)
 
@@ -22,18 +22,19 @@ Poseidon is a service center management software. Designed as a solution for kee
 * hsql db is inbuilt and can help work the app in demo mode, we can change the configurations when the product is ready to ship.
 * If an external db is used, restore the db file from the code ( a file named data.sql is available at src/main/resources/ directory)
 * Start the server
-* In http://localhost:8080/Poseidon/ our application will be up and running.
+* Application will be up and running in http://localhost:8181/ .
 * Either create a database user name as username and password as password, or edit the same in data.sql
 * try log in with admin/admin. Explore !!!
 
 ## Technologies used
 * spring boot 2.04
 * jdbc + Hibernate (migration in progress)
-* Twitter bootstrap 3
+* Bootstrap 3
 * Jasper reports
-* juni4
+* junit4
 * gradle
 
 ## The changes we plan
 * Internationalization of pages (web pages, its partially done now)
 * Bootstrap 4
+* Add more unit tests

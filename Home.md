@@ -12,7 +12,7 @@ Poseidon is a service center management solution. Designed for tracking the inve
 
 ## To contribute/try out in dev mode: set up the following apps in your dev environment
 
-* JDK 13
+* JDK 14
 * Java IDE (Preferred IntelliJ IDEA Community Edition)
 * Git (without this also it will work fine, as IntelliJ & Eclipse support checkout from the IDE itself)
 
@@ -23,11 +23,11 @@ Poseidon is a service center management solution. Designed for tracking the inve
 * If an external DB is used, restore the DB file from the code ( a file named data.sql is available at src/main/resources/ directory)
 * Start the server
 * Application will be up and running in `http://localhost:8181/`.
-* try to log in with the following credentials Username: `admin`, password: `admin`. Explore !!!
+* try to log in with the following credentials Username: `admin@admin.com`, password: `admin`. Explore !!!
 
 ## Technologies used
 * Java 14
-* spring boot 2.3.0
+* spring boot 2.3.3
 * Hibernate
 * Bootstrap 4
 * Jasper reports

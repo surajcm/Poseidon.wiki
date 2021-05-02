@@ -26,7 +26,7 @@ Poseidon is a service center management solution. Designed for tracking the inve
 * try to log in with the following credentials Username: `admin@admin.com`, password: `admin`. Explore !!!
 
 ## Technologies used
-* Java 15
+* Java 16
 * spring boot 2.4.5
 * Hibernate
 * Bootstrap 4

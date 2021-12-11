@@ -2,7 +2,7 @@
 
 Poseidon is a service center management solution. Designed for tracking the inventory and billing for a laptop service center.
 
-![Poseidon](https://s12.postimg.org/8ai4xrrkd/screenshot-192.168.71.63_9090_2017-05-19_02-12-2.jpg)
+![Poseidon](https://raw.githubusercontent.com/surajcm/Poseidon/master/dev/screens/Log_In.png)
 
 
 ## Features
@@ -27,7 +27,7 @@ Poseidon is a service center management solution. Designed for tracking the inve
 
 ## Technologies used
 * Java 17
-* spring boot 2.5.5
+* spring boot 2.6.1
 * Hibernate
 * Bootstrap 5
 * Jasper reports

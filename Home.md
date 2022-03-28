@@ -19,15 +19,15 @@ Poseidon is a service center management solution. Designed for tracking the inve
 ## Steps for testing the Application
 * Install the JDK
 * From git-bash or IntelliJ, start up the spring boot app (`./build.sh clean bootRun`)
-* h2 db is inbuilt and can help work the app in demo mode, we can change the configurations when the product is ready to ship.
+* h2 DB is inbuilt and can help work the app in demo mode, we can change the configurations when the product is ready to ship.
 * If an external DB is used, restore the DB file from the code ( a file named data.sql is available at src/main/resources/ directory)
 * Start the server
 * Application will be up and running in `http://localhost:8181/`.
 * try to log in with the following credentials Username: `admin@admin.com`, password: `admin`. Explore !!!
 
 ## Technologies used
-* Java 17
-* spring boot 2.6.1
+* Java 18
+* spring boot 2.6.4
 * Hibernate
 * Bootstrap 5
 * Jasper reports

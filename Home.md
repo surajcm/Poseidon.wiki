@@ -12,7 +12,7 @@ Poseidon is a service center management solution. Designed for tracking the inve
 
 ## To contribute/try out in dev mode: set up the following apps in your dev environment
 
-* JDK 17
+* JDK 18
 * Java IDE (Preferred IntelliJ IDEA Community Edition)
 * Git (without this also it will work fine, as IntelliJ & Eclipse support checkout from the IDE itself)
 

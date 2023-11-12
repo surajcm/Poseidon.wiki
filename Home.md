@@ -1,6 +1,6 @@
 # Poseidon
 
-Poseidon is a service center management solution. Designed for tracking the inventory and billing for a laptop service center.
+Poseidon is a service center management solution. It is Designed for tracking the inventory and billing for a laptop service center.
 
 ![Poseidon](https://raw.githubusercontent.com/surajcm/Poseidon/master/dev/screens/Log_In.png)
 
@@ -12,7 +12,7 @@ Poseidon is a service center management solution. Designed for tracking the inve
 
 ## To contribute/try out in dev mode: set up the following apps in your dev environment
 
-* JDK 18
+* JDK 21
 * Java IDE (Preferred IntelliJ IDEA Community Edition)
 * Git (without this also it will work fine, as IntelliJ & Eclipse support checkout from the IDE itself)
 
@@ -26,8 +26,8 @@ Poseidon is a service center management solution. Designed for tracking the inve
 * try to log in with the following credentials Username: `admin@admin.com`, password: `admin`. Explore !!!
 
 ## Technologies used
-* Java 18
-* spring boot 2.6.4
+* Java 21
+* spring boot 3.1.5
 * Hibernate
 * Bootstrap 5
 * Jasper reports
@@ -35,4 +35,4 @@ Poseidon is a service center management solution. Designed for tracking the inve
 * Gradle
 
 ## The changes we plan
-* Internationalization of web pages, it is partially done now
+* Internationalization of web pages, is partially done now
